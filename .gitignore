@@ -1,0 +1,16 @@
+__pycache__/
+*.pt
+*.pth
+*.log
+*.json
+*.csv
+*.npy
+*.png
+*.jpg
+*.mp4
+*.zip
+*.lock
+*.tmp
+evaluation/
+results/
+.env
