@@ -14,3 +14,14 @@ __pycache__/
 evaluation/
 results/
 .env
+
+# Local training caches and videos
+*.uint8
+*.wmv
+*.avi
+*.mkv
+*.webm
+*.part
+data/
+v31/ivc/
+v31/labels.txt

@@ -1,0 +1,5 @@
+torch==2.7.1
+numpy>=1.24,<3
+opencv-python>=4.8,<5
+Pillow>=10
+httpx>=0.27,<1
