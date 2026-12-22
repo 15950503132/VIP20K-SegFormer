@@ -1,0 +1,14 @@
+V2 val {'dice': np.float64(0.7491598015200596), 'precision': np.float64(0.7639362106958592), 'recall': np.float64(0.7349441698700347), 'positive': 64, 'frames': 64, 'tp': 172645, 'pred': 225994, 'gt': 234909}
+20:44:31 1 32 0.6710434295237064
+20:44:33 1 64 0.6349322353489697
+20:44:35 1 96 0.5988362490509948
+val vein {'dice': np.float64(0.7191193376452966), 'precision': np.float64(0.7912109814182628), 'recall': np.float64(0.6590679795154719), 'positive': 64, 'frames': 64, 'tp': 154821, 'pred': 195676, 'gt': 234909} training artery {'dice': np.float64(0.34750645931848095), 'precision': np.float64(0.3450472428748451), 'recall': np.float64(0.35000098199029794), 'positive': 32, 'frames': 32, 'tp': 17821, 'pred': 51648, 'gt': 50917}
+20:44:52 2 32 0.5835734959691763
+20:44:54 2 64 0.5627231635153294
+20:44:57 2 96 0.5482645301769177
+val vein {'dice': np.float64(0.7098227079074566), 'precision': np.float64(0.808426034215465), 'recall': np.float64(0.6326577525765297), 'positive': 64, 'frames': 64, 'tp': 148617, 'pred': 183835, 'gt': 234909} training artery {'dice': np.float64(0.44161925082977715), 'precision': np.float64(0.44426115472523103), 'recall': np.float64(0.439008582595204), 'positive': 32, 'frames': 32, 'tp': 22353, 'pred': 50315, 'gt': 50917}
+20:45:14 3 32 0.48433385137468576
+20:45:17 3 64 0.492249826900661
+20:45:19 3 96 0.47568095382303
+val vein {'dice': np.float64(0.7029441024759701), 'precision': np.float64(0.8147366767290234), 'recall': np.float64(0.618128722186038), 'positive': 64, 'frames': 64, 'tp': 145204, 'pred': 178222, 'gt': 234909} training artery {'dice': np.float64(0.5205441503833786), 'precision': np.float64(0.5244826348737988), 'recall': np.float64(0.5166643753559714), 'positive': 32, 'frames': 32, 'tp': 26307, 'pred': 50158, 'gt': 50917}
+{'V2_vip': {'dice': np.float64(0.7563044487533113), 'precision': np.float64(0.7136506272299833), 'recall': np.float64(0.8043810933812229), 'positive': 160, 'frames': 160, 'tp': 484638, 'pred': 679097, 'gt': 602498}, 'joint_vip': {'dice': np.float64(0.729507843215054), 'precision': np.float64(0.759410108323995), 'recall': np.float64(0.701871209530986), 'positive': 160, 'frames': 160, 'tp': 422876, 'pred': 556848, 'gt': 602498}, 'rclg8c8dQ1Q': {'dice': np.float64(0.0), 'precision': np.float64(0.0), 'recall': np.float64(0.0), 'positive': 8, 'frames': 80, 'tp': 0, 'pred': 1420, 'gt': 1072}, 'EKQDBj7u0-c': {'dice': np.float64(0.0), 'precision': np.float64(0.0), 'recall': np.float64(0.0), 'positive': 25, 'frames': 80, 'tp': 0, 'pred': 33584, 'gt': 21332}, 's8k98gGeFf0': {'dice': np.float64(0.0), 'precision': np.float64(0.0), 'recall': np.float64(0.0), 'positive': 21, 'frames': 80, 'tp': 0, 'pred': 17568, 'gt': 1346}}

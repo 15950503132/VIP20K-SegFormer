@@ -1,0 +1,542 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.5295100772166416,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7304768946427054,
+        "precision": 0.6722662782532449,
+        "recall": 0.799723891187529,
+        "small_dice": 0.12215018797941035,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 10204934,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 24775,
+        "pred_pixels": 205593,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.0030580856203952403,
+        "precision": 0.014190668834492099,
+        "recall": 0.001713693021073463,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 287231,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.2445116600877002
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.41989723068438217,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7369071742786454,
+        "precision": 0.6983766259183506,
+        "recall": 0.7799375695197134,
+        "small_dice": 0.11103506385581564,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9580355,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 7076,
+        "pred_pixels": 88283,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.007168005591768905,
+        "precision": 0.02308741231542196,
+        "recall": 0.0042426094886291255,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 437078,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.24802505995680477
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.372294336184467,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7371827989192473,
+        "precision": 0.7069391657968892,
+        "recall": 0.7701297965542235,
+        "small_dice": 0.10917204790176736,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9345302,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 1744,
+        "pred_pixels": 32006,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.011461579871932906,
+        "precision": 0.03635926486020075,
+        "recall": 0.006803058580468525,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 445031,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.24954812626372672
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.3456363444391199,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.739473590016538,
+        "precision": 0.71278646347077,
+        "recall": 0.7682368087108915,
+        "small_dice": 0.12530365912868566,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9245856,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 2203,
+        "pred_pixels": 96637,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.05604893076928871,
+        "precision": 0.11054725173233035,
+        "recall": 0.037541481167245254,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 807727,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.26517417359527556
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.32397242741270504,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7386646308648106,
+        "precision": 0.7165107771217455,
+        "recall": 0.7622321472909839,
+        "small_dice": 0.11784933620111679,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9125906,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 49,
+        "pred_pixels": 7905,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.000681897063795395,
+        "precision": 0.01233217010705625,
+        "recall": 0.0003506427820351492,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 67628,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.24644884264286868
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.30163011652144345,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7371417139320482,
+        "precision": 0.7006599273156721,
+        "recall": 0.7776312227939097,
+        "small_dice": 0.11263696788149324,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9520897,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 206,
+        "pred_pixels": 10946,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.041706511167233964,
+        "precision": 0.17920344800063853,
+        "recall": 0.0235994364489388,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 1259,
+        "pred_pixels": 313225,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.2596160750330941
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.29029820646346927,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7412046695948752,
+        "precision": 0.7095076565194824,
+        "recall": 0.7758662293253531,
+        "small_dice": 0.1313683379227372,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9380829,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 8,
+        "pred_pixels": 4960,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.009154315116410952,
+        "precision": 0.04172837652454631,
+        "recall": 0.005141079063220389,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 191,
+        "pred_pixels": 293038,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.2501196615704287
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.2777781421640178,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7376462324905934,
+        "precision": 0.7006289203964912,
+        "recall": 0.778793313797677,
+        "small_dice": 0.11650674858061565,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9535547,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 585,
+        "pred_pixels": 30341,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.004282683716064952,
+        "precision": 0.030628796438199858,
+        "recall": 0.00230230200770321,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 269,
+        "pred_pixels": 178786,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.24730963873555278
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.2703762171553485,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7350520538286808,
+        "precision": 0.7007195185849566,
+        "recall": 0.7729222421350488,
+        "small_dice": 0.1203654651537733,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9462438,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 41,
+        "pred_pixels": 11315,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.0012927994665363515,
+        "precision": 0.022956481360556065,
+        "recall": 0.0006651281548916139,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 0,
+        "pred_pixels": 68913,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.24544828443173905
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.26560488890876194,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7365581547035042,
+        "precision": 0.6982637819734807,
+        "recall": 0.7792965485116166,
+        "small_dice": 0.12326238154607515,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9574028,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 478,
+        "pred_pixels": 44570,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.002711861665129972,
+        "precision": 0.0355375141757904,
+        "recall": 0.0014097185229782437,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 211,
+        "pred_pixels": 94351,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.2464233387895447
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.259533968560457,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7371137248399688,
+        "precision": 0.6991723282620358,
+        "recall": 0.7794092721549754,
+        "small_dice": 0.11724930943952509,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9562970,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 219,
+        "pred_pixels": 30670,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.04398996046326675,
+        "precision": 0.1442215810193568,
+        "recall": 0.02595303152547689,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 3646,
+        "pred_pixels": 428015,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.26036789510107855
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.2586328688665952,
+    "vip": {
+      "vein": {
+        "frames": 2384,
+        "positive": 2382,
+        "dice": 0.7397562600157099,
+        "precision": 0.7036379927033558,
+        "recall": 0.7797831136485135,
+        "small_dice": 0.12424104773715072,
+        "small_n": 159,
+        "other_class_pixels": null,
+        "pred_pixels": 9506836,
+        "gt_pixels": 8578502
+      }
+    },
+    "atlas": {
+      "vein": {
+        "frames": 907,
+        "positive": 360,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "small_dice": 0.0,
+        "small_n": 72,
+        "other_class_pixels": 261,
+        "pred_pixels": 49931,
+        "gt_pixels": 988206
+      },
+      "artery": {
+        "frames": 907,
+        "positive": 638,
+        "dice": 0.006259597016608099,
+        "precision": 0.056104694605153604,
+        "recall": 0.0033147094647063744,
+        "small_dice": null,
+        "small_n": 0,
+        "other_class_pixels": 246,
+        "pred_pixels": 140523,
+        "gt_pixels": 2378489
+      }
+    },
+    "selection": 0.248671952344106
+  }
+]

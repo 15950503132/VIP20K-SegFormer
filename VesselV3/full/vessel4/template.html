@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><title>四类血管复核</title>
+<style>
+body{margin:3% auto;width:94%;max-width:1380px;color:#deebf5;background:#0b1420;font:16px/1.6 "Microsoft YaHei",sans-serif}header,nav,section{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}header{justify-content:space-between}h2{margin:0;font-size:23px}small,footer{color:#9db4c8}button,select{background:#192d41;border:1px solid #405269;color:white;padding:8px 14px;cursor:pointer;border-radius:7px;font:inherit}button.on,button:hover{border-color:#77edd7;background:#21415b}#save{background:#167568}main{display:grid;grid-template-columns:1fr 1fr;gap:12px}canvas{width:100%;background:black;display:block}#edit{cursor:crosshair;touch-action:none}b{color:#94ecdb}label{cursor:pointer}figure{margin:0;background:#152638}figcaption{padding:7px 12px}#status{color:#ffc267}#tools button{border-left:6px solid var(--c)}input{accent-color:#5ad6bf} @media(max-width:820px){main{grid-template-columns:1fr}}
+</style>
+<header><h2>血管标注复核　<small>V4 / 局部标注</small></h2><div><button onclick="file.click()">导入进度</button> <button id=save onclick="download()">导出全部修改</button><input id=file type=file accept=".json" hidden></div></header>
+<nav><button onclick="go(i-1)">上一帧</button><select id=sel onchange="go(+this.value)"></select><button onclick="go(i+1)">下一帧</button><b id=progress></b></nav>
+<main><figure><figcaption>原图与参考层　<small id=src></small></figcaption><canvas id=ref width=640 height=384></canvas></figure><figure><figcaption>人工标注　<small id=status></small></figcaption><canvas id=edit width=640 height=384></canvas></figure></main>
+<section><label><input id=seed type=checkbox checked>原标签 · 绿色</label><label><input id=pred type=checkbox checked>模型 · 动脉红 / 静脉蓝 / 冲突紫</label><label><input id=heat type=checkbox>周期运动 · 黄</label><label><input id=show type=checkbox checked>显示人工标注</label></section>
+<nav id=tools></nav>
+<section><label>笔刷半径 <input id=radius type=range min=1 max=36 value=7></label><button onclick="undo()">撤销</button><button onclick="copySeed()">复制原标签为草稿</button><button onclick="mark()">确认本帧已画区域</button></section>
+<footer>右图拖动画笔。未画区域保留为未知，擦除恢复未知。先选类别再落笔。仅确认有把握的区域。<br>左图提示不会自动写入右图。黄色表示周期运动，可能来自器械、呼吸或镜头。按住 Shift 点击左图模型区域，可将连通区域作为当前类别草稿，需人工核实。原标签为腔静脉且上下未分时禁止直接复制。<br>离线研究使用。换帧保留编辑，关闭前请导出 JSON。修改后需重新确认。已用于标注的病例应退出独立测试。</footer>
+<script>
+const data=DATA_HERE,N=640*384,colors=[[0,0,0],[253,66,84],[51,153,255],[255,160,37],[20,224,186],[255,62,62],[53,156,255],[212,91,242]],names=['擦除','主动脉','下腔静脉','肾动脉','肾静脉'];
+let i=-1,brush=1,undoList=[],mask,base,original,auto,motion,prev=null,dirty=false,ready=false,edits={};
+const $=id=>document.getElementById(id),r=$('ref').getContext('2d'),e=$('edit').getContext('2d');
+data.forEach((x,k)=>$('sel').add(new Option((k+1)+' / '+data.length+'　'+x.id,k)));
+names.forEach((s,k)=>{let b=document.createElement('button');b.textContent=s;b.style.setProperty('--c','rgb('+colors[k]+')');b.onclick=()=>{brush=k;[...$('tools').children].forEach((el,j)=>el.classList.toggle('on',k==j))};$('tools').append(b)});$('tools').children[1].click();
+function load(s,fmt='png'){if(!s)return null;let x=new Image();x.src='data:image/'+fmt+';base64,'+s;return x.decode().then(()=>{r.drawImage(x,0,0);return r.getImageData(0,0,640,384)})}
+function overlay(ctx,f){let pic=new ImageData(new Uint8ClampedArray(base.data),640,384);for(let j=0;j<N;j++){let c=f(j,4*j);if(!c)continue;for(let k=0;k<3;k++)pic.data[4*j+k]=pic.data[4*j+k]*.4+c[k]*.6}ctx.putImageData(pic,0,0)}
+function draw(){if(!ready)return;let a=$('seed').checked,b=$('pred').checked,h=$('heat').checked;
+overlay(r,(j,p)=>a&&original?.data[p]?[94,238,85]:h&&motion?.data[p]>90?[255,228,30]:b&&auto.data[p]?colors[auto.data[p]]:null);manual()}
+function manual(){let v=$('show').checked;overlay(e,j=>v&&mask[j]?colors[mask[j]]:null);$('status').textContent=edits[i]?.ok?'已确认局部标注':'未确认';$('progress').textContent='已确认 '+Object.values(edits).filter(x=>x.ok).length+' 帧'}
+async function go(k){if(k<0||k>=data.length)return;ready=false;prev=null;i=k;undoList=[];$('sel').value=k;let t=data[k];let all=await Promise.all([load(t.x,'jpeg'),load(t.m),load(t.c),load(t.h)]);if(k!==i)return;[base,original,auto,motion]=all;mask=edits[i]?.m||new Uint8Array(N);$('src').textContent=!original?'无真值':original.data.includes(11)?'腔静脉 · 上下未分':original.data.includes(2)?'下腔静脉候选':'主动脉';$('heat').disabled=!motion;ready=true;draw()}
+for(let id of ['pred','seed','heat','show'])$(id).onchange=draw;
+function record(){undoList.push(mask.slice());if(undoList.length>20)undoList.shift();dirty=true;edits[i]={m:mask,ok:false}}
+function undo(){if(!ready||!undoList.length)return;mask=undoList.pop();edits[i]={m:mask,ok:false};dirty=true;manual()}
+function copySeed(){if(!ready||!original||original.data.includes(11))return alert('请手动核对并描绘');record();for(let j=0;j<N;j++){let a=original.data[j*4];if(a==1||a==2)mask[j]=a}manual()}
+function mark(){if(!ready||!mask.some(Boolean))return alert('先绘制确定区域');edits[i]={m:mask,ok:!edits[i]?.ok};dirty=true;manual()}
+function paint(ev){let b=$('edit').getBoundingClientRect(),x=Math.floor((ev.clientX-b.left)*640/b.width),y=Math.floor((ev.clientY-b.top)*384/b.height),[u,v]=prev||[x,y],n=Math.max(1,Math.abs(x-u),Math.abs(y-v)),s=+$('radius').value;
+for(let t=1;t<=n;t++){let a=Math.round(u+(x-u)*t/n),b=Math.round(v+(y-v)*t/n);for(let h=Math.max(0,b-s);h<=Math.min(383,b+s);h++)for(let w=Math.max(0,a-s);w<=Math.min(639,a+s);w++)if((h-b)**2+(w-a)**2<=s*s)mask[h*640+w]=brush}prev=[x,y];manual()}
+$('edit').onpointerdown=ev=>{if(!ready)return;$('show').checked=true;$('edit').setPointerCapture(ev.pointerId);record();paint(ev)};$('edit').onpointermove=ev=>{if(prev)paint(ev)};$('edit').onlostpointercapture=()=>prev=null;
+$('ref').onpointerdown=ev=>{
+ if(!ready||!ev.shiftKey||!brush||!$('pred').checked)return;
+ const b=$('ref').getBoundingClientRect(),j=Math.floor((ev.clientY-b.top)*384/b.height)*640+Math.floor((ev.clientX-b.left)*640/b.width),c=auto.data[4*j];
+ if(!c||c===7)return alert('请选红色或蓝色候选区，紫色冲突区域需手绘');
+ if((c===5)!==([1,3].includes(brush)))return alert('当前类别与候选动静脉类型不匹配，请核对或手绘');
+ let stack=[j],visited=new Uint8Array(N),region=[];
+ while(stack.length){let k=stack.pop();if(visited[k]||auto.data[4*k]!==c)continue;visited[k]=1;region.push(k);if(k%640)stack.push(k-1);if(k%640<639)stack.push(k+1);if(k>=640)stack.push(k-640);if(k<N-640)stack.push(k+640)}
+ record();for(let k of region)if(!mask[k])mask[k]=brush;$('show').checked=true;manual()
+};
+function pack(m){let a=[];for(let j=0;j<N;){let k=j+1;while(k<N&&m[k]==m[j])k++;if(m[j])a.push([j,k,m[j]]);j=k}return a}
+function download(){let obj=Object.entries(edits).map(([k,x])=>({id:data[k].id,confirmed:x.ok,runs:pack(x.m)}));let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(obj)],{type:'application/json'}));a.download='vessel4_review.json';a.click();dirty=false;setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('file').onchange=async ev=>{if(dirty&&!confirm('覆盖当前进度？'))return;try{let tmp={};for(let x of JSON.parse(await ev.target.files[0].text())){let k=data.findIndex(t=>t.id===x.id);if(k<0)throw Error();let m=new Uint8Array(N);for(let [a,b,c] of x.runs){if(!(a>=0&&b<=N&&a<b&&[1,2,3,4].includes(c)))throw Error();m.fill(c,a,b)}tmp[k]={m,ok:x.confirmed===true}}edits=tmp;dirty=false;go(i)}catch{alert('文件不匹配')}};onbeforeunload=ev=>{if(dirty){ev.preventDefault();ev.returnValue=true}};go(0)
+</script></html>

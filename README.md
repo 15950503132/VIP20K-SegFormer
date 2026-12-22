@@ -36,3 +36,11 @@ prepare.py 仅按文件名匹配图像和掩膜，要求与本次实验相同的
 ## V3.1 联合分割和下腔静脉验证
 
 见 [V3.1 的环境、训练及验证步骤](v31/README.md)。该版本使用单独的 PyTorch 2 环境。
+
+## V4.1 本地训练成果
+
+- [完整成果清单与使用方法](ARTIFACTS.md)
+- [肿瘤与血管联合推理](VesselV3/full/tumor/) 和 [肿瘤分割头](VesselV3/full/tumor/tumor_head.pt)
+- [V3.1 训练报告](VesselV3/full/report.md) 与 [数据审计](VesselV3/full/audit17.md)
+
+肿瘤分支使用单病例伪标注进行探索性试训，跨病例表现很弱。输出未经医学核实，不能用于诊断或确定切缘。

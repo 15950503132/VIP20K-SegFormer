@@ -25,3 +25,14 @@ results/
 data/
 v31/ivc/
 v31/labels.txt
+
+# Never stage the generated annotation viewer, caches or input clips.
+**/review.html
+*.cache
+*.tar.gz
+*.whl
+**/tumor/pkgs/
+**/tumor/win/
+**/tumor/sam2-main/
+**/tumor/frames/
+**/tumor/tracks/

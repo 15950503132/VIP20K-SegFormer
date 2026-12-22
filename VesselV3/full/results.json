@@ -1,0 +1,95 @@
+{
+  "best_epoch": 4,
+  "test/vip": {
+    "vein": {
+      "frames": 1946,
+      "positive": 1946,
+      "dice": 0.7597905564506134,
+      "precision": 0.680257258588822,
+      "recall": 0.860383595166147,
+      "small_dice": 0.25656441402658664,
+      "small_n": 132,
+      "other_class_pixels": null,
+      "pred_pixels": 9481044,
+      "gt_pixels": 7496132
+    }
+  },
+  "test/atlas": {
+    "vein": {
+      "frames": 4714,
+      "positive": 15,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 14,
+      "other_class_pixels": 0,
+      "pred_pixels": 62862,
+      "gt_pixels": 4725
+    },
+    "artery": {
+      "frames": 4714,
+      "positive": 854,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 615,
+      "other_class_pixels": 0,
+      "pred_pixels": 84064,
+      "gt_pixels": 332481
+    }
+  },
+  "kidney_holdout/atlas": {
+    "vein": {
+      "frames": 7968,
+      "positive": 3430,
+      "dice": 0.07920270489493772,
+      "precision": 0.6096251412949186,
+      "recall": 0.042352583442300806,
+      "small_dice": 0.0005233690174308557,
+      "small_n": 1248,
+      "other_class_pixels": 9371,
+      "pred_pixels": 304328,
+      "gt_pixels": 4380512
+    },
+    "artery": {
+      "frames": 7968,
+      "positive": 3933,
+      "dice": 0.009040335891977912,
+      "precision": 0.023129501054688806,
+      "recall": 0.005618107250992535,
+      "small_dice": 0.007309421320852517,
+      "small_n": 1150,
+      "other_class_pixels": 141047,
+      "pred_pixels": 1167643,
+      "gt_pixels": 4807135
+    }
+  },
+  "kidney85": {
+    "vein": {
+      "frames": 85,
+      "positive": 85,
+      "dice": 0.11637634846190283,
+      "precision": 0.8840462193391445,
+      "recall": 0.062287987316731776,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 9866,
+      "gt_pixels": 140027
+    },
+    "artery": {
+      "frames": 85,
+      "positive": 34,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 18604,
+      "pred_pixels": 26690,
+      "gt_pixels": 40607
+    }
+  }
+}

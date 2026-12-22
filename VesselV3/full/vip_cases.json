@@ -1,0 +1,50 @@
+{
+  "V2LDP": {
+    "frames": 708,
+    "positive": 708,
+    "dice": 0.8524845510187502,
+    "precision": 0.8745382472839008,
+    "recall": 0.8315157753185342,
+    "small_dice": 0.35144510705875337,
+    "small_n": 27,
+    "other_class_pixels": null,
+    "pred_pixels": 3785576,
+    "gt_pixels": 3981441
+  },
+  "V2LPD": {
+    "frames": 1238,
+    "positive": 1238,
+    "dice": 0.6964572083910737,
+    "precision": 0.6002649446295377,
+    "recall": 0.8293622398099861,
+    "small_dice": 0.27281476691007983,
+    "small_n": 105,
+    "other_class_pixels": null,
+    "pred_pixels": 4856109,
+    "gt_pixels": 3514691
+  },
+  "V3.1LDP": {
+    "frames": 708,
+    "positive": 708,
+    "dice": 0.8580696943678227,
+    "precision": 0.842944385091786,
+    "recall": 0.8737477209884562,
+    "small_dice": 0.3349028909761836,
+    "small_n": 27,
+    "other_class_pixels": null,
+    "pred_pixels": 4126933,
+    "gt_pixels": 3981441
+  },
+  "V3.1LPD": {
+    "frames": 1238,
+    "positive": 1238,
+    "dice": 0.6699383614329698,
+    "precision": 0.5548589148479849,
+    "recall": 0.8452447171031536,
+    "small_dice": 0.23643622207188464,
+    "small_n": 105,
+    "other_class_pixels": null,
+    "pred_pixels": 5354107,
+    "gt_pixels": 3514691
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "train/vip": {
+    "total": 14542,
+    "valid": 14542,
+    "vein": 14541,
+    "artery": null
+  },
+  "val/vip": {
+    "total": 2384,
+    "valid": 2384,
+    "vein": 2382,
+    "artery": null
+  },
+  "test/vip": {
+    "total": 1946,
+    "valid": 1946,
+    "vein": 1946,
+    "artery": null
+  },
+  "test/atlas": {
+    "total": 4714,
+    "valid": 4714,
+    "vein": 15,
+    "artery": 854
+  },
+  "train/atlas": {
+    "total": 15295,
+    "valid": 15295,
+    "vein": 1398,
+    "artery": 4803
+  },
+  "kidney_holdout/atlas": {
+    "total": 7968,
+    "valid": 7968,
+    "vein": 3430,
+    "artery": 3933
+  },
+  "val/atlas": {
+    "total": 907,
+    "valid": 907,
+    "vein": 360,
+    "artery": 638
+  }
+}

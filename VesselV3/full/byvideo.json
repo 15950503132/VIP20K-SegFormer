@@ -1,0 +1,288 @@
+{
+  "rclg8c8dQ1Q": {
+    "vein": {
+      "frames": 2540,
+      "positive": 11,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 10,
+      "other_class_pixels": 0,
+      "pred_pixels": 0,
+      "gt_pixels": 3660
+    },
+    "artery": {
+      "frames": 2540,
+      "positive": 225,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 225,
+      "other_class_pixels": 0,
+      "pred_pixels": 30211,
+      "gt_pixels": 35275
+    }
+  },
+  "EKQDBj7u0-c": {
+    "vein": {
+      "frames": 1023,
+      "positive": 0,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 62862,
+      "gt_pixels": 0
+    },
+    "artery": {
+      "frames": 1023,
+      "positive": 324,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 85,
+      "other_class_pixels": 0,
+      "pred_pixels": 53390,
+      "gt_pixels": 276206
+    }
+  },
+  "s8k98gGeFf0": {
+    "vein": {
+      "frames": 1151,
+      "positive": 4,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 4,
+      "other_class_pixels": 0,
+      "pred_pixels": 0,
+      "gt_pixels": 1065
+    },
+    "artery": {
+      "frames": 1151,
+      "positive": 305,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 305,
+      "other_class_pixels": 0,
+      "pred_pixels": 463,
+      "gt_pixels": 21000
+    }
+  },
+  "ibPeqahGcSo": {
+    "vein": {
+      "frames": 5020,
+      "positive": 5,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 4,
+      "other_class_pixels": 0,
+      "pred_pixels": 0,
+      "gt_pixels": 4544
+    },
+    "artery": {
+      "frames": 5020,
+      "positive": 1631,
+      "dice": 0.7543568899577213,
+      "precision": 0.7023980801742821,
+      "recall": 0.8146169141266,
+      "small_dice": 0.49385117365930586,
+      "small_n": 396,
+      "other_class_pixels": 0,
+      "pred_pixels": 1762660,
+      "gt_pixels": 1519842
+    }
+  },
+  "6qb-oFqRjbE": {
+    "vein": {
+      "frames": 4618,
+      "positive": 49,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 37,
+      "other_class_pixels": 93,
+      "pred_pixels": 9416,
+      "gt_pixels": 54744
+    },
+    "artery": {
+      "frames": 4618,
+      "positive": 539,
+      "dice": 0.691214960472964,
+      "precision": 0.6867171228713789,
+      "recall": 0.6957721061109154,
+      "small_dice": 0.0,
+      "small_n": 119,
+      "other_class_pixels": 0,
+      "pred_pixels": 1280054,
+      "gt_pixels": 1263395
+    }
+  },
+  "pfMlLui0jhA": {
+    "vein": {
+      "frames": 907,
+      "positive": 360,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": 0.0,
+      "small_n": 72,
+      "other_class_pixels": 2203,
+      "pred_pixels": 96637,
+      "gt_pixels": 988206
+    },
+    "artery": {
+      "frames": 907,
+      "positive": 638,
+      "dice": 0.05604893076928871,
+      "precision": 0.11054725173233035,
+      "recall": 0.037541481167245254,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 807727,
+      "gt_pixels": 2378489
+    }
+  },
+  "SbqubK1FX50": {
+    "vein": {
+      "frames": 1248,
+      "positive": 699,
+      "dice": 0.7476689541533659,
+      "precision": 0.6519153970311021,
+      "recall": 0.8763940064183725,
+      "small_dice": 0.5512775102626598,
+      "small_n": 302,
+      "other_class_pixels": 5357,
+      "pred_pixels": 2081109,
+      "gt_pixels": 1548056
+    },
+    "artery": {
+      "frames": 1248,
+      "positive": 335,
+      "dice": 0.3464714271815922,
+      "precision": 0.6469592374709143,
+      "recall": 0.23658619324927913,
+      "small_dice": 0.0,
+      "small_n": 31,
+      "other_class_pixels": 1228,
+      "pred_pixels": 129359,
+      "gt_pixels": 353740
+    }
+  },
+  "EjKZ3ddx8eY": {
+    "vein": {
+      "frames": 956,
+      "positive": 0,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 16,
+      "gt_pixels": 0
+    },
+    "artery": {
+      "frames": 956,
+      "positive": 0,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 1498,
+      "gt_pixels": 0
+    }
+  },
+  "MIFNpGu1cC8": {
+    "vein": {
+      "frames": 1011,
+      "positive": 0,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 361,
+      "pred_pixels": 361,
+      "gt_pixels": 0
+    },
+    "artery": {
+      "frames": 1011,
+      "positive": 1003,
+      "dice": 0.7926447526958543,
+      "precision": 0.7100938521492107,
+      "recall": 0.8969141704010738,
+      "small_dice": 0.20626118669020582,
+      "small_n": 2,
+      "other_class_pixels": 0,
+      "pred_pixels": 2027977,
+      "gt_pixels": 1605565
+    }
+  },
+  "ZQmRKPkyB3Q": {
+    "vein": {
+      "frames": 660,
+      "positive": 0,
+      "dice": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 484,
+      "pred_pixels": 812,
+      "gt_pixels": 0
+    },
+    "artery": {
+      "frames": 660,
+      "positive": 660,
+      "dice": 0.9077903726721112,
+      "precision": 0.8907068262306912,
+      "recall": 0.9255420504826644,
+      "small_dice": null,
+      "small_n": 0,
+      "other_class_pixels": 0,
+      "pred_pixels": 1213891,
+      "gt_pixels": 1168203
+    }
+  },
+  "HAaMkM113Jw": {
+    "vein": {
+      "frames": 1782,
+      "positive": 644,
+      "dice": 0.8539892296528282,
+      "precision": 0.8049334022006229,
+      "recall": 0.9094124221054344,
+      "small_dice": 0.6403071038692579,
+      "small_n": 296,
+      "other_class_pixels": 23873,
+      "pred_pixels": 638910,
+      "gt_pixels": 565508
+    },
+    "artery": {
+      "frames": 1782,
+      "positive": 635,
+      "dice": 0.5950352101825588,
+      "precision": 0.5370117280615326,
+      "recall": 0.6671163419681959,
+      "small_dice": 0.5031219187158573,
+      "small_n": 438,
+      "other_class_pixels": 16211,
+      "pred_pixels": 377556,
+      "gt_pixels": 303923
+    }
+  }
+}

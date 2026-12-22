@@ -1,0 +1,17 @@
+{
+  "phase": "done",
+  "time": "2026-12-16 23:32:21",
+  "epoch": 13,
+  "best": 0.26517417359527556,
+  "wait": 8,
+  "counts": {
+    "train/vip": 14542,
+    "val/vip": 2384,
+    "test/vip": 1946,
+    "test/atlas": 4714,
+    "train/atlas": 15295,
+    "kidney_holdout/atlas": 7968,
+    "val/atlas": 907
+  },
+  "best_epoch": 4
+}

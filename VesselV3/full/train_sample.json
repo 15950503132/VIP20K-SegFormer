@@ -1,0 +1,30 @@
+{
+  "epoch": 3,
+  "seen": 25997,
+  "sample": {
+    "vein": {
+      "frames": 615,
+      "positive": 56,
+      "dice": 0.7504906586694611,
+      "precision": 0.7011650926556973,
+      "recall": 0.8072812873654842,
+      "small_dice": 0.4680176867554038,
+      "small_n": 27,
+      "other_class_pixels": 1468,
+      "pred_pixels": 92439,
+      "gt_pixels": 80288
+    },
+    "artery": {
+      "frames": 615,
+      "positive": 196,
+      "dice": 0.7272877235631185,
+      "precision": 0.8000401123144806,
+      "recall": 0.6666640138793831,
+      "small_dice": 0.23192546516057905,
+      "small_n": 44,
+      "other_class_pixels": 783,
+      "pred_pixels": 209412,
+      "gt_pixels": 251308
+    }
+  }
+}

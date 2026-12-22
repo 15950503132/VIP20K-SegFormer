@@ -1,0 +1,13 @@
+split,id,procedure,n,v,a,neither,vpct,apct,samples,minus15,same,plus15
+test,rclg8c8dQ1Q,appendectomy,2540,11,225,2304,0.0023,0.0226,89,99.5,143.0,97.4
+test,EKQDBj7u0-c,cholecystectomy,1023,0,324,699,0.0,0.4394,83,85.9,103.8,86.1
+test,s8k98gGeFf0,cholecystectomy,1151,4,305,846,0.0015,0.0297,84,95.7,135.6,96.9
+train,ibPeqahGcSo,appendectomy,5020,5,1631,3385,0.0015,0.4928,89,77.0,113.6,76.6
+kidney_holdout,5YDMlxTl0k8,hemicolectomy,7968,3430,3933,3081,0.8956,0.9829,69,63.4,83.4,59.1
+train,6qb-oFqRjbE,hemicolectomy,4618,49,539,4041,0.0191,0.4449,68,34.8,51.2,35.4
+val,pfMlLui0jhA,hemicolectomy,907,360,638,75,1.7694,4.2657,76,63.3,90.9,64.3
+train,SbqubK1FX50,hemicolectomy,1248,699,335,433,2.0213,0.4604,78,46.8,60.7,42.2
+train,EjKZ3ddx8eY,sigmoidcolectomy,956,0,0,956,0.0,0.0,87,93.7,141.2,90.7
+train,MIFNpGu1cC8,sigmoidcolectomy,1011,0,1003,8,0.0,2.5849,86,80.7,88.0,80.7
+train,ZQmRKPkyB3Q,sigmoidcolectomy,660,0,660,0,0.0,2.8806,80,75.5,106.3,78.0
+train,HAaMkM113Jw,splenectomy,1782,645,635,1115,0.5165,0.2776,88,46.3,59.6,47.0

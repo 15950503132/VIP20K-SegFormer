@@ -1,0 +1,26 @@
+{
+  "rclg8c8dQ1Q": {
+    "frames": 80,
+    "positive": 8,
+    "tp": 0,
+    "pred": 28727,
+    "gt": 1072,
+    "dice": 0.0
+  },
+  "EKQDBj7u0-c": {
+    "frames": 80,
+    "positive": 25,
+    "tp": 0,
+    "pred": 24469,
+    "gt": 21332,
+    "dice": 0.0
+  },
+  "s8k98gGeFf0": {
+    "frames": 80,
+    "positive": 21,
+    "tp": 0,
+    "pred": 19034,
+    "gt": 1346,
+    "dice": 0.0
+  }
+}

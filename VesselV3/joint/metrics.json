@@ -1,0 +1,52 @@
+{
+  "V2_vip": {
+    "dice": 0.7563044487533113,
+    "precision": 0.7136506272299833,
+    "recall": 0.8043810933812229,
+    "positive": 160,
+    "frames": 160,
+    "tp": 484638,
+    "pred": 679097,
+    "gt": 602498
+  },
+  "joint_vip": {
+    "dice": 0.729507843215054,
+    "precision": 0.759410108323995,
+    "recall": 0.701871209530986,
+    "positive": 160,
+    "frames": 160,
+    "tp": 422876,
+    "pred": 556848,
+    "gt": 602498
+  },
+  "rclg8c8dQ1Q": {
+    "dice": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "positive": 8,
+    "frames": 80,
+    "tp": 0,
+    "pred": 1420,
+    "gt": 1072
+  },
+  "EKQDBj7u0-c": {
+    "dice": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "positive": 25,
+    "frames": 80,
+    "tp": 0,
+    "pred": 33584,
+    "gt": 21332
+  },
+  "s8k98gGeFf0": {
+    "dice": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "positive": 21,
+    "frames": 80,
+    "tp": 0,
+    "pred": 17568,
+    "gt": 1346
+  }
+}
